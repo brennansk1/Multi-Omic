@@ -1,0 +1,12 @@
+version: 1.0
+project_name: 'test_project'
+
+data_sources: []
+
+metadata:
+  path: ''
+  patient_id_col: ''
+  batch_variables: []
+  target_variable: ''
+
+analysis: []

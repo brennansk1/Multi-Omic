@@ -1,0 +1,32 @@
+# Standard Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Project-specific ignores
+data/
+results/
+htmlcov/
+.coverage
+.pytest_cache/
+site/
+tcga_brca_demo/
+test_data/
+
+# IDE ignores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS ignores
+.DS_Store
+Thumbs.db

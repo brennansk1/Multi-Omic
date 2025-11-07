@@ -1,0 +1,81 @@
+site_name: Omiverse CLI API Documentation
+site_description: Comprehensive API documentation for the Omiverse multi-omics integration CLI
+site_author: Kilo Code
+
+theme:
+  name: material
+  palette:
+    primary: blue
+    accent: blue
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            docstring_options:
+              ignore_init_summary: no
+            merge_init_into_class: yes
+            show_signature_annotations: yes
+            show_symbol_type_heading: yes
+            show_symbol_type_toc: yes
+            signature_crossrefs: yes
+            show_root_heading: yes
+            show_root_full_path: yes
+            show_object_full_path: no
+            show_category_heading: yes
+            show_labels: yes
+            show_source: yes
+            group_by_category: yes
+            heading_level: 1
+            inherited_members: yes
+            separate_signature: no
+            show_if_no_docstring: yes
+            show_docstring_attributes: yes
+            show_docstring_functions: yes
+            show_docstring_classes: yes
+            show_docstring_modules: yes
+            filters: ["!^_"]
+
+nav:
+  - Home: index.md
+  - API Reference:
+      - CLI Module: api/cli.md
+      - Configuration Module: api/config.md
+      - Logger Module: api/logger.md
+      - Data Ingestion Module: api/data_ingestion.md
+      - Analysis Module: api/analysis.md
+      - GNN Analysis Module: api/gnn_analysis.md
+      - Graph Database Module: api/graph_db.md
+      - Reporting Module: api/reporting.md
+  - Usage Examples: usage.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+
+extra:
+  version:
+    provider: mike

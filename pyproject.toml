@@ -1,0 +1,65 @@
+[project]
+name = "omiverse"
+version = "0.1.0"
+description = "A multi-omic data analysis and integration CLI"
+authors = [
+    { name = "Kilo Code", email = "kilo.code@example.com" },
+]
+dependencies = [
+    "typer",
+    "rich",
+    "python-dotenv",
+    "neo4j",
+    "py2neo",
+    "pyyaml",
+    "rpy2",
+    "torch",
+    "torch_geometric",
+    "torch_scatter",
+    "torch_sparse",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "dowhy",
+    "plotly",
+    "docker-compose",
+    "anndata",
+    "mudata",
+    "pysam",
+    "cyvcf2",
+    "openpyxl",
+    "harmonypy",
+    "mofapy2",
+    "onpls",
+    "scjive",
+    "requests",
+    "flask",
+    "pydantic",
+]
+
+[project.scripts]
+omiverse = "omiverse.cli:app"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.0.0"
+pytest-cov = "^4.0.0"
+
+[tool.coverage.run]
+source = ["src"]
+omit = [
+    "*/tests/*",
+    "*/venv/*",
+    "*/__pycache__/*",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "raise AssertionError",
+    "raise NotImplementedError",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
